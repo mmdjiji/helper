@@ -6,7 +6,7 @@
 
 一个方便的手册，可以快速发给需要帮助的人
 
-<a href="https://std.ac/helper"><img src="https://shields.io/badge/Read-Now-blue?style=for-the-badge&color=blue" /></a> &nbsp; 
+<a href="https://xza.cc/helper"><img src="https://shields.io/badge/Read-Now-blue?style=for-the-badge&color=blue" /></a> &nbsp; 
 <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://shields.io/badge/License-BY--NC--SA--4.0-white?style=for-the-badge&color=green"></a>
 
 GitHub: <a href="https://github.com/mmdjiji/helper">mmdjiji/helper</a>
